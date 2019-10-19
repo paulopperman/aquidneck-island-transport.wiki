@@ -1,3 +1,3 @@
 Welcome to the aquidneck-island-transport wiki!
 
-[Traffic Assignment Zones](traffic-assignment-zones)
+[Traffic Assignment Zones](https://github.com/paulopperman/aquidneck-island-transport/wiki/Traffic-Assignment-Zones)
