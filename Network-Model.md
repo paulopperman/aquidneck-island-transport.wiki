@@ -1,0 +1,1 @@
+Narrow turning lanes are used in places where the road is wide enough to allow passing of a left turning vehicle.  The lane is set to less than a car width to partially block the neighboring lane.
